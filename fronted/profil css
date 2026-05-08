@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-widht, initial=scale=1.0">
+    <title>Muhammad Nafi Yusdi</title>
+    <style> 
+        /*kotak masuk */
+        #container {
+            background-color:light gray;
+            width: 500px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        /* judul */
+        h1 {
+            color: aqua;
+            font-family: arial, sans-serif;
+            font size: 28px;
+            text align: center;
+            margin: botton 20px;
+        }
+
+        /* foto */
+        .foto{
+            display: block;
+            margin: auto;
+            width: 150px;
+            height: 150px;
+            border: 2px solid black;
+            border-radius: 50%;
+        }
+
+        /* paragraf deskripsi */
+        .deskripsi{
+            color: black;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 16px;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        /* hobi */
+        .hobi {
+            margin-bottom: 5px;
+            color: blue;
+        }
+
+
+    </style>
+ </head>  
+ <body>
+    <div id="container">
+        <h1>Muhammad nafi Yusdi</h1>
+        <img src="nafi.jpg" class="foto">
+
+         <p class="deskripsi">Halo nama saya <b>Muhammad nafi yusdi</b> saya bersekolah di smk telkom banjarbaru cita cita saya ingin menjadi orang sukseks</p>
+        <h2>Hobi saya</h2>
+        <ul class="hobi">
+            <li>jalan-jalan</li>
+            <li>kuliner</li>
+            <li>turu </li>
+            <li>olahraga kalo ada mood</li>
+        </ul>
+
+
+    </div>
+ </body>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan position css</title>
+    <style>
+        /* 1. Badge Absolute */
+        .parent-box {
+            position: relative;
+            width: 250px;
+            height: 150px;
+            background: blanchedalmond;
+            margin: 20px;
+            padding: 10px;
+        }
+        .Badge {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            background: darkgrey;
+            color: whitesmoke;
+            padding: 5px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+
+        /* 2. Header Fixed */
+        .fixed-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: steelblue;
+            padding: 15px;
+            text-align:center ;
+            font-weight: bold;
+            z-index: 1000;
+        }
+        .content {
+            margin-top: 70px;
+            padding: 20px;
+        }
+        /* 3. Siderbar Sticky */
+        .layout {
+            display: flex;
+            gap: 20px;
+        }
+
+        .siderbar {
+            flex: 1;
+            height: 300px;
+            background: rgb(98, 255, 0);
+            padding: 15px;
+            position: -webkit-sticky; /* safari */
+            position: sticky;
+            top:  10px;
+            border: 1px solid black;
+        }
+
+        .main-content {
+            flex: 3;
+            padding: 15px;
+            border: 1px solid aqua;
+        }
+
+        .long-text {
+            height: 1500px;
+            background: linear-gradient(cyan, cyan);
+        }
+    </style>
+</head>
+<body>
+    <!-- 1. Badge Absolute -->
+     <h2>1. Badge Absolute</h2>
+     <div class="parent-box">
+     <div class="Badge">New</div>
+     <p>Ini adalah kotak dengan badge absolute di pojok kanan atas</p>
+     </div>
+
+     <!-- 2. Header Fixed.-->
+      <div class="fixed-header">Ini Header Fixed</div>
+      <div class="content">
+        <h2>2. Header Fixed</h2>
+        <p>Scroll halaman ini untuk melihat header tetap menempel di atas.</p>
+        <p class="long-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quo architecto, cum aliquid saepe quibusdam, odit rem dignissimos corporis eaque quos nesciunt sunt ipsam magnam voluptates voluptatem cumque maxime ullam aperiam quis optio consequuntur explicabo iste ratione. Cumque similique eum saepe, ab alias animi temporibus ipsam ipsum obcaecati debitis pariatur nam odit sint eaque quasi, voluptates quae illo a accusamus. Ea cupiditate velit fugiat, voluptates dolor est facere atque hic corrupti ab voluptate debitis exercitationem cum labore, doloribus id doloremque. A similique sint dolorem laudantium, autem quaerat quos! Nesciunt soluta ut alias sunt minus. Culpa cupiditate, dicta eum exercitationem laboriosam vel dolorem dolor unde aliquid magni deleniti delectus odio laudantium? Dicta, perspiciatis vitae ea distinctio suscipit perferendis nemo aliquid corporis cumque atque beatae accusamus tenetur expedita obcaecati! Nesciunt magni aperiam cum dolorum quod repellat tempore provident debitis odio doloremque aliquam incidunt laudantium deleniti rem earum temporibus, impedit fuga ipsam totam explicabo blanditiis hic tenetur vero iure. Quia sunt maiores officia! Eaque nesciunt, fuga animi mollitia laudantium eius veniam exercitationem, saepe aperiam obcaecati error adipisci accusamus. Ipsa, veniam harum error mollitia, repudiandae cum voluptate laborum illo quo exercitationem eveniet pariatur doloribus delectus at necessitatibus beatae. Id alias similique optio totam dolor repellat omnis eius, rerum aspernatur, sed provident quae. Est, possimus quos vitae et pariatur similique. Eum eos in, labore tempore corporis accusantium tenetur minima officia error iusto, adipisci laudantium quo culpa, vero sed aliquam eligendi nulla quae libero. Excepturi deleniti necessitatibus, reiciendis adipisci velit quasi ipsam quaerat nihil quam sit aperiam eius, earum suscipit atque in iure sapiente delectus quod deserunt blanditiis voluptatibus odio assumenda dicta. Numquam autem laborum quidem, nemo reprehenderit, minima, necessitatibus velit rerum tempore repellendus perspiciatis sit. Voluptas maxime perferendis nostrum, fugit odit ipsa accusantium, doloribus ab obcaecati nulla tenetur tempora fuga exercitationem tempore cum. Ullam consequatur, doloremque earum amet iusto nihil cumque debitis aperiam sapiente libero esse vel repellendus iure atque nulla quod ipsum beatae! Accusamus placeat, tenetur asperiores fugiat sit ullam iusto dignissimos inventore sed harum hic quasi minima, quis eaque vel libero nisi, voluptate minus maiores animi illum sint magni! Impedit, repellat excepturi! Beatae quas, quisquam velit sapiente maiores eum maxime est accusantium magnam expedita, eaque veniam accusamus et neque sint labore numquam, cumque rerum esse saepe. Ut labore impedit, atque tenetur, nostrum libero cumque a itaque tempore fugit suscipit autem rem quas facere sint. Quam, nobis porro reiciendis dolore, asperiores excepturi neque esse modi debitis eum magnam enim. Blanditiis aliquam ipsum dignissimos quae veritatis reiciendis id sit ducimus enim magni voluptatibus, voluptatum temporibus perspiciatis accusantium fuga aut similique minus voluptates harum neque maxime corporis. Exercitationem sint earum ut voluptatibus cupiditate reiciendis magnam voluptas debitis, neque sapiente hic eos distinctio consequatur, accusamus a blanditiis deleniti!</p>
+      </div>
+      <!-- 3. Sidebar Sticky-->
+       <h2>3. Siderbar Sticky</h2>
+       <div class="layout">
+        <div class="siderbar">
+        <h3>Sidebar</h3>
+        <p>Sidebar ini Sticky. Coba scroll halaman, sidebar tetap menempel.</p>
+       </div>
+       <div class="main-content">
+        <p>Ini area konten utama.</p>
+        <div class="long-text"></div>
+       </div>
+</body>
+</html>

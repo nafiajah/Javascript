@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil web saya</title>
+    <style>
+        /*container grid*/
+        .container {
+            display: grid;
+            grid-template-rows: 100px 50px 1fre 70fr;
+            height: 100vh;
+        }
+
+        /*header*/
+        .header {
+            background: green;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /*navbar pakai flexbox*/
+          .navbar {
+            background: #1e2124;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* main content pakai grid */
+        .main {
+            display: grid;
+            grid-template-columns: 30% 70%;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .sidebar {
+            background: #f2f2f2;
+            padding: 10px;
+        }
+
+        .content {
+            background: #fafafa;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .content img {
+            width: 150px;
+            border-radius: 50%;
+            
+        }
+
+        /* footer */
+        .footer {
+            background: #1e2124;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">Spotify</div>
+
+        <div class="navbar">
+             
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contant</a>
+         
+            
+        </div>
+
+        <div class="main">
+            <div class="sidebar">
+                <p>Pencarian</p>
+                <label> </label>
+                    <input type="text" name="Nama" placeholder=""><br>
+                <h3>Specificion</h3>
+                <ul>
+                    <li>Musik</li>
+                    <li>kategori jenis</li>
+                    <li>podcast</li>
+                    <li>koleksi</li>
+                </ul>
+        </div>
+
+        <div class="content">
+            <h2>Tentang spotify</h2>
+            <img src="spotify.png" alt="foto profil saya">
+            <p>Spotify adalah aplikasi layanan streaming musik, podcast, dan audio digital yang memungkinkan pengguna mendengarkan jutaan lagu dari berbagai artis di seluruh dunia. Aplikasi ini bisa digunakan di smartphone, komputer, dan tablet.</p>
+        </div>
+
+       
+    </div>   
+     <div class="footer">@ 2025 web saya</div>
+</body>
+</html>
