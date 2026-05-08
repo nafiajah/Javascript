@@ -1,0 +1,30 @@
+<!DOCTYPE HTML>
+<html>
+ <head>
+<BODy></BODy>
+<H1>Text formatting</H1>
+<HR>
+<p> <b>Teks formatting itu penting!</b> karena dapat membuat tulisan terlihat lebih menarik sehingga akan membuat<b> pengunjung senang</b></p>
+<p><i>Ini adalah garis miring, </i> <s>dan ini teks untuk tercoret</s></p>
+<p><u>Lihatlah ini contoh teks format teks yang ada garis bawahnya</u></p>
+<p style="background-color: yellow;">SMK Telkom Banjarbaru hadir sebagai sekolah pusat keunggulan akan selalu memberikan berbagai informasi tentang sekolah,PPDB,prestasi dan karya siswa,guru,perpustakaan,kurikulum dan lain-lain. Sehingga, orang tua dan masyarakat dapat memperoleh informasi serta akses secara terbuka cepat dan akurat.</p>
+<h6>latihan Heading</h6>
+<h5>latihan Heading</h5>
+<h4>latihan Heading</h4>
+<h3>latihan Heading</h3>
+<h2>latihan Heading</h2>
+<h1>latihan Heading</h1>
+<hr>
+
+<h1 style="color: red;">HEADING MERAH</h1>
+<h2 style="color: yellow;">HEADING KUNING</h2>
+<H3 style="color: green;">HEADING HIJAU</H3>
+<H4 style="color: blue;">HEADING BIRU</H4>
+<H5 style="color: magenta;">HEADING MANGENTA</H5>
+<H6  style="color: gray;">HEADING GREY</H6>
+<h1 style="background-color: yellow;">BACKGROUND KUNING</h1>
+<H2 style="background-color: green;">BACKGROUND HIJAU</H2>
+<H3 style="background-color: blue;">BACKGROUND BIRU</H3>
+<H4 style="background-color: chocolate;">BACKGROUND CHOCOLATE</H4>
+<H5 style="background-color: aqua;">BACKGROUND AQUA </H5>
+<H6 style="background-color: RED;">BACKGROUND MERAH </H6>

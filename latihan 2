@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>A.rumus molekul</h3>
+    <img src="images/tabel.jpg" height="200" width="400"
+
+
+    <p>Senyawa molekul adalah gabungan dari duo atom atau lebih yang berikatan secara kimia. <u><b>senyawa molekuler</b></u> tediri dari atom-atom yang berikatan dan memiliki perbedaan jenis. Misalnya pada saat air <b>H<sub>2</sub>O,</b>amonia <b>NH<sub>2</sub></b> dan urena. Selain itu, senyawa molekuler juga terikat dalam satu ikatan konvalen. <b>Senyawa molekuler</b> pun tidak memiliki ion yang muatan listriknya "positif" ataupun "negatif" . Sifat dari senyawa molekuler ditentukan oleh gaya antarmolekul. Biasanya senyawa molekuler memiliki perbedaan dengan senyawa ionik.</p>
+    <a href=target="_blank">Klik Link ini untuk mempelajari apa itu molekul</a><br>
+    <a href= target="_self">Klik LInk untuk mempelajari apa itu atom </a><br>
+
+    <h3 style="color: blue;">B.Macam-macam rumus molekul</h3>
+    <ol>
+        <li>Air H<sub>2</sub>O</li>
+        <li>butana C<sub>4</sub>H<sub>10</sub></li>
+        <li>etana C<sub>2</sub>H<sub>10</sub></li>
+        <li>Etena C<sub>2</sub>H<sub>4</sub></li>
+        <li>etuna C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></li>
+    </ol>
+    <h3 style="color: blue;">C.Rumus kuadrat</h3>
+    <ol>
+        <li>1X<sup>2</sup>+bx+c=0</li>
+        <li>2x<SUP>2</SUP>-x-15=</li>
+        <li>3x<sup>3</sup>-2y <sup>2</sup>=</li>
+        <li>7X<sup>3</sup>-X-15=</li>
+        <li>6X<sup>6</sup>-3y<sup>3</sup>=</li>
+        <li>4x<sup>4</sup>-4y<sup>4</sup></li>
+
+    </ol>
+
+</body>
+</html>
